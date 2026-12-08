@@ -1,0 +1,20 @@
+{
+  "name": "huaweicloudsdkcampusgo",
+  "package": "huaweicloudsdkcampusgo",
+  "version": "1.0.0",
+  "title": "مكتبة huaweicloudsdkcampusgo — مكتبة huaweicloudsdkcampusgo للغة APL للغة APL",
+  "description": "مكتبة huaweicloudsdkcampusgo للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkcampusgo.",
+  "entry": "huaweicloudsdkcampusgo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "huaweicloudsdkcampusgo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "huaweicloudsdkcampusgo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-huaweicloudsdkcampusgo"
+}
