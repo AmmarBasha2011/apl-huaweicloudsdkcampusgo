@@ -3,7 +3,7 @@
  "package": "huaweicloudsdkcampusgo",
  "version": "1.0.0",
  "title": "مكتبة huaweicloudsdkcampusgo للغة APL",
- "description": "مكتبة huaweicloudsdkcampusgo للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkcampusgo.",
+ "description": "استخدام خدمة CampusGo السحابية من هواوي بأسماء عربية: المناطق والعميل غير المتزامن.",
  "entry": "huaweicloudsdkcampusgo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
